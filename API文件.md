@@ -1,4 +1,5 @@
-## 注意： API文件也可以在打開API server後，直接在瀏覽器上輸入http://127.0.0.1:8000/docs看到
+## 注意事項 
+API文件也可以在打開API server後，直接在瀏覽器上輸入http://127.0.0.1:8000/docs看到
 ### ```GET /``` 
 說明：這只是測試用而已
 ![image](https://github.com/wadxs90123/YT-Downloader/assets/85378478/88829732-b976-4753-86a9-140d21491f5b)
