@@ -12,3 +12,6 @@ API文件也可以在打開API server後，直接在瀏覽器上輸入http://127
 ### ```GET /video/{video_id}```
 說明：給他名字，回傳你檔案
 ![image](https://github.com/wadxs90123/YT-Downloader/assets/85378478/8b986cd0-ee58-46b7-b04f-0f410ba683c7)
+
+### ```GET /video/{video_id}/name
+![image](https://github.com/wadxs90123/YT-Downloader/assets/85378478/b769b730-83eb-4cd3-a89d-b37517d3788d)
